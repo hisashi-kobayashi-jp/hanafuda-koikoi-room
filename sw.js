@@ -1,5 +1,5 @@
-// 花札こいこいルーム Service Worker（オフライン対応）
-const CACHE = 'hanafuda-koikoi-v1';
+// 花札（こいこい） Service Worker（オフライン対応）
+const CACHE = 'hanafuda-koikoi-v2';
 const PRECACHE = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
 
 self.addEventListener('install', (event) => {
